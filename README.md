@@ -1,6 +1,6 @@
 # Flower Classification Project
 
-本项目是2025届大数据挑战赛，100类花卉分类识别，使用swin-transformer
+本项目是2025届大数据挑战赛，100类花卉分类识别，使用swin-transformer，数据可自行去官网寻找
 
 ## 项目结构
 
