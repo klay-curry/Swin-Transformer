@@ -1,6 +1,6 @@
 # Flower Classification Project
 
-本项目是一个基于 Swin Transformer 的花卉图像分类项目，旨在提供一个高性能的基线模型和完整的预测工作流。
+本项目是2025届大数据挑战赛，100类花卉分类识别，使用swin-transformer
 
 ## 项目结构
 
